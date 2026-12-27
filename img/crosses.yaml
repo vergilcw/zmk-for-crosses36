@@ -28,54 +28,54 @@ layers:
   - $$mdi:apple-keyboard-option$$
   - {t: Z, h: '$$mdi:apple-keyboard-option$$'}
   - {t: X, h: '$$mdi:apple-keyboard-shift$$'}
-  - C
-  - V
+  - {t: C, h: LMouse}
+  - {t: V, h: Lower}
   - B
   - N
   - {t: M, h: Lower}
-  - ','
+  - {t: ',', h: RMouse}
   - {t: ., h: '$$mdi:apple-keyboard-shift$$'}
   - {t: /, h: '$$mdi:apple-keyboard-option$$'}
   - $$mdi:apple-keyboard-option$$
   - {t: '$$mdi:keyboard-tab$$', h: Mouse}
   - {t: '$$mdi:backspace$$', h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: '$$mdi:keyboard-esc$$', h: Lower}
+  - {t: Del, h: Lower}
   - {t: '$$mdi:keyboard-return$$', h: '$$mdi:apple-keyboard-control$$'}
   - {t: '$$mdi:keyboard-space$$', h: Raise}
   - $$mdi:apple-keyboard-command$$
   Lower:
   - {t: '$$mdi:transfer$$', type: trans}
   - '!'
-  - Home
-  - $$mdi:arrow-up-bold$$
-  - End
+  - PrtSc
+  - '&bt_sel_4'
+  - '&bt_sel_3'
   - '%'
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
-  - F1
-  - F2
-  - F3
-  - F4
+  - {t: '$$mdi:bluetooth-off$$', h: clear}
+  - F7
+  - F8
+  - F9
+  - F10
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - '1'
-  - $$mdi:arrow-left-bold$$
-  - $$mdi:arrow-down-bold$$
-  - $$mdi:arrow-right-bold$$
+  - $$mdi:skip-previous$$
+  - $$mdi:play-pause$$
+  - $$mdi:skip-next$$
   - '5'
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - F4
   - F5
-  - F7
+  - F6
   - F11
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:brightness-5$$
   - $$mdi:volume-minus$$
   - $$mdi:volume-mute$$
-  - $$mdi:volume-plus$$
+  - {t: '$$mdi:volume-plus$$', type: held}
   - $$mdi:brightness-7$$
   - {t: '$$mdi:swap-horizontal$$', h: USB/BT}
-  - {t: F1, type: held}
+  - {t: F1, type: held alternate}
   - F2
   - F3
   - F12
@@ -83,9 +83,9 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {type: held alternate}
-  - {t: '$$mdi:mouse-left-click$$', h: left}
-  - {t: '$$mdi:mouse-right-click$$', h: right}
-  - {t: '$$mdi:mouse$$', h: middle}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
   Raise:
   - {t: '$$mdi:transfer$$', type: trans}
   - '!'
@@ -97,7 +97,7 @@ layers:
   - '7'
   - '8'
   - '9'
-  - PrtSc
+  - ':'
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - '`'
@@ -113,10 +113,10 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - \
-  - $$mdi:skip-previous$$
-  - ⇧+$$mdi:play-pause$$
-  - ⇧+$$mdi:skip-next$$
-  - {t: '$$mdi:bluetooth-off$$', h: clear}
+  - {t: '$$mdi:mouse$$', h: middle}
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - '0'
   - '1'
   - '2'
@@ -131,11 +131,11 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   Mouse:
   - {t: '$$mdi:transfer$$', type: trans}
-  - {h: '4', s: '$$mdi:bluetooth-connect$$'}
+  - $$mdi:transfer-up$$
   - Home
   - $$mdi:arrow-up-bold$$
   - End
-  - {h: '3', s: '$$mdi:bluetooth-connect$$'}
+  - '&bt_sel_2'
   - $$mdi:transfer-up$$
   - '['
   - ']'
@@ -143,23 +143,23 @@ layers:
   - '='
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {h: '5', s: '$$mdi:bluetooth-connect$$'}
+  - $$mdi:transfer-down$$
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - {h: '2', s: '$$mdi:bluetooth-connect$$'}
+  - '&bt_sel_1'
   - $$mdi:transfer-down$$
   - (
   - )
-  - ;
-  - ':'
+  - ''''
+  - '"'
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:apple-keyboard-option$$
   - {t: '$$mdi:mouse$$', h: middle}
   - {t: '$$mdi:mouse-right-click$$', h: right}
   - {t: '$$mdi:mouse-left-click$$', h: left}
-  - {h: '1', s: '$$mdi:bluetooth-connect$$'}
+  - '&bt_sel_0'
   - {t: '$$mdi:lock-open-variant$$', h: studio}
   - '{'
   - '}'
@@ -172,3 +172,94 @@ layers:
   - $$mdi:keyboard-return$$
   - $$mdi:keyboard-space$$
   - {t: '$$mdi:transfer$$', type: trans}
+  LMouse:
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - Home
+  - $$mdi:arrow-up-bold$$
+  - End
+  - $$mdi:transfer-up$$
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - $$mdi:transfer-down$$
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: held}
+  - Lower
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - {t: '$$mdi:mouse$$', h: middle}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:mouse$$', h: middle}
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - $$mdi:apple-keyboard-control$$
+  - $$mdi:apple-keyboard-shift$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  RMouse:
+  - {t: '$$mdi:transfer$$', type: trans}
+  - $$mdi:transfer-up$$
+  - Home
+  - $$mdi:arrow-up-bold$$
+  - End
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - $$mdi:transfer-down$$
+  - $$mdi:arrow-left-bold$$
+  - $$mdi:arrow-down-bold$$
+  - $$mdi:arrow-right-bold$$
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:mouse$$', h: middle}
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - Lower
+  - {t: '$$mdi:minus-circle-outline$$', type: held}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-control$$
+  - {t: '$$mdi:mouse-left-click$$', h: left}
+  - {t: '$$mdi:mouse-right-click$$', h: right}
+  - {t: '$$mdi:mouse$$', h: middle}
+combos:
+- p: [19, 20]
+  k: $$mdi:keyboard-esc$$
+- p: [15, 16]
+  k: $$mdi:keyboard-esc$$

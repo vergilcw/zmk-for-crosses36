@@ -1,0 +1,30 @@
+name: Follow central keymap
+
+# Pull layout changes from https://github.com/vergilcw/keymap and build new firmware when there are any.
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  follow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/follow-keymap.sh
+      - name: Commit and build if the layout changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Follow the central keymap"
+          git push
+          # Pushes made with this token do not start workflows by themselves.
+          gh workflow run build.yml --ref "$GITHUB_REF_NAME"
+          gh workflow run draw-keymaps.yml --ref "$GITHUB_REF_NAME"
