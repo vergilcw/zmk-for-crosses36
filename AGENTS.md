@@ -31,7 +31,7 @@ HeeTuic modified PCB, two nice!nano v2, one PMW3610 sensor).
 
 Key positions: 12 per row × 3 rows = 0–35, thumbs 36–41. Row r, column c (0–11) → `12*r + c`.
 Left half = columns 0–5 + thumbs 36–38; right half = columns 6–11 + thumbs 39–41.
-Layer indices: Base 0, Lower 1, Raise 2, Mouse 3, LMouse 4, RMouse 5 (keep these; the overlay refers to them by number).
+Layer indices: Base 0, Lower 1, Raise 2, Nav 3, LMouse 4, RMouse 5 (keep these; the overlay refers to them by number).
 
 ## Approval boundaries (hard rules)
 

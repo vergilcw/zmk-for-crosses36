@@ -27,10 +27,10 @@ differences listed below.
 
 | Layer | Reach | What's there |
 | --- | --- | --- |
-| **Base** | — | QWERTY, mod-taps on the bottom row (Alt/Shift on Z X . /), thumbs: Tab/Mouse · Bspc/Shift · Del/Lower — Ret/Ctrl · Space/Raise · Gui. **J+K or D+F together = Esc** |
+| **Base** | — | QWERTY, mod-taps on the bottom row (Alt/Shift on Z X . /), thumbs: Tab/Nav · Bspc/Shift · Del/Lower — Ret/Ctrl · Space/Raise · Gui. **J+K or D+F together = Esc** |
 | **Lower** | hold left-inner thumb, `V` or `M` | Print Screen, Bluetooth profiles 4/3 and clear, media, volume, brightness, F-keys in numpad order, USB/BT toggle. **Trackball scrolls.** |
 | **Raise** | hold right-middle thumb | Symbols on the left, numpad on the right, mouse clicks on the left hand. **Trackball in slow "snipe" mode.** |
-| **Mouse** | hold left-outer thumb | Bluetooth profiles 0–2, PgUp/PgDn, Home/End/arrows, mouse buttons, brackets/parens, quotes, Studio unlock |
+| **Nav** | hold left-outer thumb | Bluetooth profiles 0–2, PgUp/PgDn, Home/End/arrows, mouse buttons, brackets/parens, quotes, Studio unlock |
 | **LMouse** | hold `C` | Clicks on the left thumbs; arrows, Home/End, PgUp/PgDn and clicks on the right hand; add `V` to scroll |
 | **RMouse** | hold `,` | Clicks on the right thumbs; arrows, Home/End, PgUp/PgDn and clicks on the left hand; add `M` to scroll |
 
@@ -47,7 +47,7 @@ differences listed below.
 | Base | Pointer |
 | Lower | Scroll (both axes) |
 | Raise | Slow pointer (snipe, ¼ speed) |
-| Mouse, LMouse, RMouse | Pointer |
+| Nav, LMouse, RMouse | Pointer |
 
 All trackball movement is rotated **45° counterclockwise**: rolling toward 10:30 moves the pointer
 straight up, to suit the hand angle. The layers are set with `scroll-layers` / `snipe-layers` in
@@ -67,7 +67,7 @@ This repo checks for changes every day (or run *Actions > Follow central keymap*
 the diagram above.
 
 [ZMK Studio](https://zmk.studio/) also works: connect the **right half** over USB, then press **Studio unlock**
-(Mouse layer → N).
+(Nav layer → N).
 
 > Studio-saved changes are stored on the keyboard and override the compiled keymap, even after re-flashing.
 > Run *Restore Stock Settings* in Studio after flashing a new keymap.
