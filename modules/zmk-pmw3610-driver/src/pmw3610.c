@@ -590,14 +590,16 @@ K_TIMER_DEFINE(automouse_layer_timer, deactivate_automouse_layer, NULL);
 static enum pixart_input_mode get_input_mode_for_current_layer(const struct device *dev) {
     const struct pixart_config *config = dev->config;
     uint8_t curr_layer = zmk_keymap_highest_layer_active();
-    for (size_t i = 0; i < config->scroll_layers_len; i++) {
-        if (curr_layer == config->scroll_layers[i]) {
-            return SCROLL;
-        }
-    }
     for (size_t i = 0; i < config->snipe_layers_len; i++) {
         if (curr_layer == config->snipe_layers[i]) {
             return SNIPE;
+        }
+    }
+    // A scroll layer counts whenever it is active, not only when it is the highest one, so that
+    // holding LMouse or RMouse and then Lower scrolls.
+    for (size_t i = 0; i < config->scroll_layers_len; i++) {
+        if (zmk_keymap_layer_active(config->scroll_layers[i])) {
+            return SCROLL;
         }
     }
     return MOVE;
